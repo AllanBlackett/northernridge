@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Metal Roofing &amp; Siding in Barrie | Northern Ridge Ltd.</title>
-<meta name="description" content="Metal roofing, siding and framing for barns, shops and commercial buildings in Barrie and Simcoe County. View Northern Ridge projects and request a quote.">
+<title>Metal Roofing &amp; Siding in Grey County | Northern Ridge Ltd.</title>
+<meta name="description" content="Metal roofing, siding and framing for barns, shops and commercial buildings. Based in Durham, West Grey, serving Grey County and southern Ontario.">
 <!-- PREVIEW ONLY: remove the next line when the site is approved to go live -->
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#15191c">
@@ -176,7 +176,10 @@ footer{background:var(--charcoal);padding-block:56px 28px}
 dialog{--focus:#fff;border:0;color:#fff;background:var(--charcoal)}
 dialog::backdrop{background:rgba(0,0,0,.86)}
 #viewer{width:min(96vw,calc(100vh - 110px));width:min(96vw,calc(100dvh - 110px));max-width:none;max-height:none;padding:0;overflow:hidden}
-#viewer :is(img,canvas){width:100%;max-height:calc(100vh - 150px);object-fit:contain;background:#000}
+.stage{position:relative;width:100%;max-height:calc(100vh - 150px);background:#000}
+.stage:before{content:'Loading photo';position:absolute;inset:0;display:grid;place-items:center;font-size:17px;opacity:0;animation:wait 0s .4s forwards}
+.stage :is(img,canvas){position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
+@keyframes wait{to{opacity:1}}
 .viewer-bar{display:flex;align-items:center;gap:6px;padding:8px 8px 8px 16px}
 .viewer-bar p{margin-right:auto;font-size:17px;line-height:1.3}
 .viewer-bar button{min-width:48px;min-height:46px;padding:6px 12px;border:0;background:none;color:#fff;font:700 20px/1 Ridge,'Arial Narrow',Arial,sans-serif;text-transform:uppercase;cursor:pointer}
@@ -279,7 +282,7 @@ dialog::backdrop{background:rgba(0,0,0,.86)}
 <section class="hero on-dark">
   <img src="images/roof.jpg" srcset="images/roof-800.jpg 800w, images/roof.jpg 1440w" sizes="(max-width:640px) 100vw, 72vw" width="1440" height="1440" fetchpriority="high" alt="Black metal roof on a long shop building, seen from above">
   <div class="wrap">
-    <h1><span>Metal Roofing</span> <span>&amp; Siding</span> <span class="place">Barrie &amp; Simcoe County</span></h1>
+    <h1><span>Metal Roofing</span> <span>&amp; Siding</span> <span class="place">Grey County &amp; Southern Ontario</span></h1>
     <p>Northern Ridge Ltd. installs metal roofing, siding, interior panels and framing for barns, shops and commercial buildings.</p>
     <div class="actions"><a class="btn" href="#quote">Request a Quote</a><a class="btn line" href="#work">View Our Work</a></div>
   </div>
@@ -329,9 +332,9 @@ dialog::backdrop{background:rgba(0,0,0,.86)}
       </ul>
     </div>
     <div class="side">
-      <figure><button class="photo" type="button" data-full="images/shed-full.jpg"><img loading="lazy" src="images/shed.jpg" width="1100" height="825" alt="Small shed with green metal siding and white trim"></button><figcaption>Shed with green metal siding</figcaption></figure>
+      <figure><button class="photo" type="button" data-full="images/shed-full.jpg" data-size="1300/975"><img loading="lazy" src="images/shed.jpg" width="1100" height="825" alt="Small shed with green metal siding and white trim"></button><figcaption>Shed with green metal siding</figcaption></figure>
       <!-- Confirm the scope of work on this building before launch -->
-      <figure><button class="photo" type="button" data-full="images/covered-entry-full.jpg"><img loading="lazy" src="images/covered-entry.jpg" width="1100" height="888" alt="Building under construction with a covered entry, dark metal trim and wood strapping"></button><figcaption>Covered entry, work in progress</figcaption></figure>
+      <figure><button class="photo" type="button" data-full="images/covered-entry-full.jpg" data-size="1165/940"><img loading="lazy" src="images/covered-entry.jpg" width="1100" height="888" alt="Building under construction with a covered entry, dark metal trim and wood strapping"></button><figcaption>Covered entry, work in progress</figcaption></figure>
     </div>
   </div>
 </section>
@@ -354,7 +357,8 @@ dialog::backdrop{background:rgba(0,0,0,.86)}
 <section class="area">
   <div class="wrap">
     <div id="areas">
-      <h2>Serving Barrie &amp; Simcoe County</h2>
+      <h2>Based in Durham, West Grey</h2>
+      <p class="lead">We work throughout Grey County and nearby, including Hanover, Markdale, Mount Forest, Walkerton and Owen Sound. We also travel across southern Ontario, including Collingwood, Orangeville, Guelph and Barrie.</p>
       <p class="lead">Not sure if your property is covered? Give your nearest town or crossroads and we’ll let you know. You don’t need to share a full address.</p>
       <a class="link" href="#quote" id="coverage">Ask about your location</a>
     </div>
@@ -405,7 +409,7 @@ dialog::backdrop{background:rgba(0,0,0,.86)}
 <footer class="on-dark">
   <div class="wrap">
     <div class="foot">
-      <div><a class="brand" href="#top"><svg viewBox="0 0 90 55" aria-hidden="true"><path fill="#ff981c" d="M0 48L35 5l14 17 10-12 31 38-32-25-9 11-14-16z"/><path fill="#fff" d="M15 49l20-24 20 24-20-13zm37-12 7-8 16 20-16-10z"/></svg>Northern Ridge Ltd.</a><p>Metal roofing, siding, interior panels and framing in Barrie and Simcoe County, Ontario.</p></div>
+      <div><a class="brand" href="#top"><svg viewBox="0 0 90 55" aria-hidden="true"><path fill="#ff981c" d="M0 48L35 5l14 17 10-12 31 38-32-25-9 11-14-16z"/><path fill="#fff" d="M15 49l20-24 20 24-20-13zm37-12 7-8 16 20-16-10z"/></svg>Northern Ridge Ltd.</a><p>Metal roofing, siding, interior panels and framing in Grey County and across southern Ontario.</p></div>
       <div><h2>Explore</h2><ul><li><a href="#work">Our work</a></li><li><a href="#services">Services</a></li><li><a href="#process">How it works</a></li><li><a href="#areas">Service area</a></li><li><a href="#faq">Questions</a></li></ul></div>
       <div><h2>Contact</h2><ul><li><a href="#quote">Request a quote</a></li><li><button type="button" data-call>Call Us</button></li><li><a href="https://www.instagram.com/northernridge26/" target="_blank" rel="noopener">Instagram</a></li></ul></div>
     </div>
@@ -415,7 +419,7 @@ dialog::backdrop{background:rgba(0,0,0,.86)}
 
 <div class="bar" id="bar"><button class="btn call" type="button" data-call>Call Us</button><a class="btn" href="#quote">Request a Quote</a></div>
 
-<dialog id="viewer" aria-label="Project photo"><img src="data:," alt=""><div class="viewer-bar"><p aria-live="polite"></p><button type="button" data-step="-1">Back</button><button type="button" data-step="1">Next</button><button type="button" data-close autofocus>Close</button></div></dialog>
+<dialog id="viewer" aria-label="Project photo"><div class="stage"></div><div class="viewer-bar"><p aria-live="polite"></p><button type="button" data-step="-1">Back</button><button type="button" data-step="1">Next</button><button type="button" data-close autofocus>Close</button></div></dialog>
 <dialog id="calldemo" aria-labelledby="call-title"><h3 id="call-title">This will start a call</h3><p>On the finished site, tapping this button calls Northern Ridge. No number is connected in this preview.</p><button class="btn" type="button" data-close>Close</button></dialog>
 
 <script>
@@ -440,12 +444,20 @@ $$('[data-call]').forEach(b=>b.onclick=()=>$('#calldemo').showModal());
 
 /* Photo viewer */
 const viewer=$('#viewer'),photos=$$('.photo');let shown=0;
+const stage=viewer.querySelector('.stage');
+/* Start downloading a large photo before it is needed */
+function preload(i){const b=photos[(i+photos.length)%photos.length];if(!window.loadPhoto&&!b.ready){b.ready=new Image();b.ready.src=b.dataset.full}}
 function show(i){
   shown=(i+photos.length)%photos.length;
-  const b=photos[shown],img=b.querySelector('img'),big=viewer.querySelector('img');
-  big.alt=img.alt;window.loadPhoto?loadPhoto(big,b.dataset.full):big.src=b.dataset.full;
+  const b=photos[shown],big=document.createElement('img');
+  big.alt=b.querySelector('img').alt;
+  stage.style.aspectRatio=b.dataset.size||'1';
+  stage.replaceChildren(big); /* a new element each time, so the last photo can never flash up */
+  window.loadPhoto?loadPhoto(big,b.dataset.full):big.src=b.dataset.full;
   viewer.querySelector('p').textContent=(b.closest('.barn')?'Barn roof: ':'')+b.nextElementSibling.textContent;
+  preload(shown+1);preload(shown-1);
 }
+photos.forEach((b,i)=>['pointerenter','pointerdown','focus'].forEach(e=>b.addEventListener(e,()=>preload(i))));
 photos.forEach((b,i)=>{b.setAttribute('aria-label','Enlarge photo: '+b.querySelector('img').alt);b.onclick=()=>{show(i);viewer.showModal()}});
 viewer.querySelectorAll('[data-step]').forEach(b=>b.onclick=()=>show(shown+Number(b.dataset.step)));
 viewer.onkeydown=e=>{if(e.key==='ArrowRight')show(shown+1);if(e.key==='ArrowLeft')show(shown-1)};
@@ -511,7 +523,7 @@ function clearForm(){picked=[];form.reset();drawThumbs();Object.keys(rules).forE
 $('#clear').onclick=()=>{clearForm();edit();f.name.focus()};
 $('#sample').onclick=()=>{
   clearForm();
-  Object.assign(f.name,{value:'Sample Customer'});f.phone.value='705-555-0142';f.town.value='Elmvale';
+  Object.assign(f.name,{value:'Sample Customer'});f.phone.value='519-555-0142';f.town.value='Hanover';
   f.service.value='Metal roofing';f.timeline.value='1 to 3 months';
   f.details.value='Barn roof, roughly 40 x 80 feet. A few panels are missing near the peak and water gets in when it rains.';
 };
